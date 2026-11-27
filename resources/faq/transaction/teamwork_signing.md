@@ -1,17 +1,15 @@
-# 为什么我的协作里没有签名？
+# 為什麼我的協作裡沒有簽名？
 
-无论您是否为该钱包的创建人，如果您的团队没有为您开通签名权限，您将无法进行签名操作。
+不管您是否該錢包的創建人，如果您的團隊並沒有為你開設簽名權限，您是不可以進行簽名的。
 
-您可以按照以下步骤检查权限：
+您可以到 管理 -> 成員 查看自己的角色
 
-1. 进入 **管理 -> 成员**，查看自己的角色。
+<figure><img src="../../../.gitbook/assets/image (1243).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (1181).png" alt=""><figcaption></figcaption></figure>
+然後到 管理 -> 角色 查看自己的權限，請注意簽名權限是在合作的範疇內。
 
-2. 然后进入 **管理 -> 角色**，查看自己的权限。请注意，签名权限属于协作范围内的权限设置。
+<figure><img src="../../../.gitbook/assets/image (1244).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (1182).png" alt=""><figcaption></figcaption></figure>
+成功開啟權限後在協作裡便可以看到簽名的地方。
 
-3. 成功开通权限后，您将在协作页面中看到签名的入口。
-
-<figure><img src="../../../.gitbook/assets/image (1183).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1245).png" alt=""><figcaption></figcaption></figure>

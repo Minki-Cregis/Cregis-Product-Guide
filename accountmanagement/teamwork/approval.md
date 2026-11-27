@@ -1,47 +1,47 @@
-# 审批流
+# 審批
 
-当交易触发策略，且当前账号被指定为审批人并拥有审批操作权限时，该交易会进入协作 > 待审批，审批人可以对交易进行审批或驳回。Cregis 支持单笔审批和批量审批，帮助团队高效处理待审批交易。审批完成后，可以在协作 > 已审批中查看已经处理的审批记录。
+當交易觸發策略，且當前賬號被指定為審批人並擁有審批操作權限時，該交易會進入協作 > 待審批，審批人可以對交易進行審批或駁回。Cregis 支持單筆審批和批量審批，幫助團隊高效處理待審批交易。審批完成後，可以在協作 > 已審批中查看已經處理的審批記錄。
 
-**单笔审批**
+**單筆審批**
 
-进入协作 > 待审批，找到需要处理的交易，点击交易右侧的「处理」。
+進入協作 > 待審批，找到需要處理的交易，點擊交易右側的「處理」。
 
-<figure><img src="../../.gitbook/assets/image (1149).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1192).png" alt=""><figcaption></figcaption></figure>
 
-进入审批详情后，可以查看该笔交易的详细信息，确认交易信息后，可以根据实际情况选择：
+進入審批詳情後，可以查看該筆交易的詳細信息，確認交易信息後，可以根據實際情況選擇：
 
-**审批**：同意该交易继续执行。\
-**驳回**：拒绝该交易，交易将终止。
+**審批**：同意該交易繼續執行。\
+**駁回**：拒絕該交易，交易將終止。
 
-<figure><img src="../../.gitbook/assets/image (1150).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1193).png" alt=""><figcaption></figcaption></figure>
 
-点击「审批/驳回」 后，系统会要求进行身份验证，输入交易密码并点击「确定」。身份验证通过后，系统会提示操作成功。
+點擊「審批/駁回」 後，系統會要求進行身份驗證，輸入交易密碼並點擊「確定」。身份驗證通過後，系統會提示操作成功。
 
-**审批通过后**：交易进入后续流程。\
-**审批驳回后**：交易终止。
+**審批通過後**：交易進入後續流程。\
+**審批駁回後**：交易終止。
 
-<figure><img src="../../.gitbook/assets/image (1084).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1194).png" alt=""><figcaption></figcaption></figure>
 
-**批量审批**
+**批量審批**
 
-当待审批交易较多时，可以使用批量审批一次处理多笔交易，提高审批效率。进入协作 > 待审批，点击右上角的「批处理」。
+當待審批交易較多時，可以使用批量審批一次處理多筆交易，提高審批效率。進入協作 > 待審批，點擊右上角的「批處理」。
 
-<figure><img src="../../.gitbook/assets/image (1085).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1195).png" alt=""><figcaption></figcaption></figure>
 
-勾选需要处理的交易，选择交易后，可以根据实际情况选择：
+勾選需要處理的交易，選擇交易後，可以根據實際情況選擇：
 
-**审批**：同意该交易继续执行。\
-**驳回**：拒绝该交易，交易将终止。
+**審批**：同意該交易繼續執行。\
+**駁回**：拒絕該交易，交易將終止。
 
-<figure><img src="../../.gitbook/assets/image (1086).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1196).png" alt=""><figcaption></figcaption></figure>
 
-如需对本次操作进行备注说明，可在备注弹窗输入备注信息（非必填），点击「确定」。
+如需對本次操作進行備註說明，可在備註彈窗輸入備註信息（非必填），點擊「確定」。
 
-<figure><img src="../../.gitbook/assets/image (1087).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1198).png" alt=""><figcaption></figcaption></figure>
 
-系统会要求进行身份验证，输入交易密码并点击「确定」。身份验证通过后，系统会提示操作成功。
+系統會要求進行身份驗證，輸入交易密碼並點擊「確定」。身份驗證通過後，系統會提示操作成功。
 
-**审批通过后**：交易进入后续流程。\
-**审批驳回后**：交易终止。
+**審批通過後**：交易進入後續流程。\
+**審批駁回後**：交易終止。
 
-<figure><img src="../../.gitbook/assets/image (1088).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1199).png" alt=""><figcaption></figcaption></figure>
