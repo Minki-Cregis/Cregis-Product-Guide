@@ -1,18 +1,23 @@
-# 充值团队账户
+# 充值團隊賬戶
 
-**请注意Cregis账户费用**<mark style="color:green;">**仅适用于以下情况**</mark>**：**&#x20;
+## 充值團隊賬戶
 
-* 购买团队方案及团队的附加功能
-* 购买Tron能量（更多详情请参阅“[Tron能量](../../transaction-riskcontrol/transaction/tron_energy_mode.md)”）
+<mark style="color:green;">**請注意，Cregis賬戶費用僅適用於以下情況：**</mark>
 
-您可以按照以下步骤为您的账户充值： 前往账户费用页面。
+* 購買團隊方案及團隊的附加功能
+* 充值到您的加密卡
+* 購買Tron能量（更多詳情請參閱“[Tron能量](../../transaction_and_risk-control/transaction/tron_energy_mode.md)”）
 
-1.  前往账户费用页面。<br>
+您可以按照以下步驟為您的賬戶充值：
 
-    <figure><img src="../../.gitbook/assets/image (33).png" alt=""><figcaption></figcaption></figure>
-2.  点击“充值”，弹出窗口将显示加密地址。<br>
+1.  前往賬戶費用頁面。\
+    <br>
 
-    <figure><img src="../../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
-3.  如果充值成功，您可以在此查看您的余额和详细信息。<br>
+    <figure><img src="../../.gitbook/assets/image (997).png" alt=""><figcaption></figcaption></figure>
+2.  點擊“充值”，彈出窗口將顯示加密地址。<br>
 
-    <figure><img src="../../.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (998).png" alt=""><figcaption></figcaption></figure>
+3.  如果充值成功，您可以在此查看您的餘額和詳細信息。\
+    <br>
+
+    <figure><img src="../../.gitbook/assets/image (999).png" alt=""><figcaption></figcaption></figure>
