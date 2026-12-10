@@ -48,7 +48,7 @@
   * [Transaction Resend](3.-wallet-and-risk-control/transaction/transaction-resend.md)
   * [Report](3.-wallet-and-risk-control/transaction/report.md)
   * [Tron Energy Mode](3.-wallet-and-risk-control/transaction/tron-energy-mode.md)
-  * [Cregis On-Chain Transaction Gas Fee Deduction Rules Explanation](3.-wallet-and-risk-control/transaction/gas-fee-rules.md)
+  * [Gas Fee Deduction Rules Explanation](3.-wallet-and-risk-control/transaction/gas-fee-rules.md)
 * [Policy Engine](3.-wallet-and-risk-control/policy-engine.md)
 * [Auto-Collection/Signing](3.-wallet-and-risk-control/auto-collection-signing.md)
 * [AML Query](3.-wallet-and-risk-control/aml-query.md)
