@@ -1,3 +1,3 @@
-# Cregis會提供測試環境嗎？
+# Cregis 会提供测试环境吗？
 
-Cregis可以向客戶提供測試環境，如有興趣可以跟我們[預約演示](https://www.cregis.com/hk/contact-us)。
+Cregis 可以向客户提供测试环境，如有兴趣可以与我们[<mark style="color:green;">**预约演示**</mark>](https://www.cregis.com/zh/contact-us)。

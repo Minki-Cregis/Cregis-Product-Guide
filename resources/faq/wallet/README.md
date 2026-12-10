@@ -1,6 +1,2 @@
-# 錢包相關
-
-{% hint style="info" %}
-
-{% endhint %}
+# 钱包相关
 

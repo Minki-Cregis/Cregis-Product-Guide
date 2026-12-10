@@ -1,46 +1,52 @@
-# 賬戶安全
+# 帐户安全
 
-## **Google 2FA**
+## Google 2FA
 
-如果您想獲取用於Google身份驗證器的密鑰，您可以點擊Google驗證器的“重置”。請注意您需要先驗證之前的Google身份驗證器或進行郵箱驗證才可以進行下一步。
+如果您想重置用于Google身份验证器的密钥，您可以点击Google 2FA下的“重置”。请注意您需要验证之前的Google身份验证器才可以进行下一步。
 
-<figure><img src="../.gitbook/assets/image (1000).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (1001).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (37).png" alt=""><figcaption></figcaption></figure>
 
-驗證通過後，您可以查看密鑰和二維碼。您可以掃描二維碼或複製密鑰到您的設備，並將其添加到Google身份驗證器中。之後，您需要輸入新的Google驗證碼以進行最終確認。
+验证通过后，您可以查看密钥和二维码。您可以扫描二维码或复制密钥到您的设备，并将其添加到Google身份验证器中。之后，您需要输入新的Google验证代码以进行最终确认。
 
-<figure><img src="../.gitbook/assets/image (1002).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (42).png" alt=""><figcaption></figcaption></figure>
 
-## **郵箱**
+## **邮箱**
 
-您可以在下方修改您的郵箱。點擊“重置”，然後您需要進行Google驗證或郵箱驗證
+您可以在下方更改您的邮箱。点击“重置”，然后您需要进行Google身份验证器验证。
 
-<figure><img src="../.gitbook/assets/image (1003).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (38).png" alt=""><figcaption></figcaption></figure>
 
-驗證完成後，您可以輸入新的郵箱並點擊“確認”。
+<figure><img src="../.gitbook/assets/image (39).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (1004).png" alt=""><figcaption></figcaption></figure>
+验证码将发送至您的新邮箱，您需要在Cregis中输入该验证码进行验证，验证后便可输入新电邮地址。
 
-驗證碼將發送至您的新郵箱，您需要在Cregis中輸入該驗證碼進行驗證，驗證後便可成功完成更改。
+<figure><img src="../.gitbook/assets/image (41).png" alt=""><figcaption></figcaption></figure>
 
-## **交易密碼**
 
-您可以按照下方步驟重置交易密碼。
 
-<figure><img src="../.gitbook/assets/image (1005).png" alt=""><figcaption></figcaption></figure>
+## 交易密码
 
-您可以輸入新密碼並點擊“確認”。請注意，您的密碼必須滿足以下條件：
+你可以根据下方步骤重置交易密码
 
-1. 長度為8到16個字符&#x20;
-2. 僅允許大寫字母、小寫字母和數字
+<figure><img src="../.gitbook/assets/image (43).png" alt=""><figcaption></figcaption></figure>
 
-點擊“確認”後，您需要輸入Google 2FA驗證碼。完成驗證後，您的密碼將成功重置。
+您可以输入新密码并点击“确认”。请注意，您的密码必须满足以下条件：
 
-## **設備**
+1. 长度为8到16个字符
+2. 仅允许大写字母、小写字母和数字
 
-您可以在下方查看您的登錄設備信息。系統將顯示您的設備ID和Cregis版本，您還可以查看登錄記錄，包括登錄時間和IP地址。
+<figure><img src="../.gitbook/assets/image (44).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (1006).png" alt=""><figcaption></figcaption></figure>
+点击“确认”后，您需要输入Google 2FA验证码。完成验证后，您的密码将成功重置。
 
-<figure><img src="../.gitbook/assets/image (1007).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
+
+## 设备
+
+您可以在下方查看您的登录设备信息。系统将显示您的设备ID和Cregis版本，您还可以查看登录记录，包括登录时间和IP地址。
+
+<figure><img src="../.gitbook/assets/image (46).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (47).png" alt=""><figcaption></figcaption></figure>

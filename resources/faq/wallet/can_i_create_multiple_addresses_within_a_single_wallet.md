@@ -1,5 +1,6 @@
-# 可以在一個錢包內創建多個地址嗎？
+# 我可以在一个钱包内创建多个地址吗？
 
-可以，Cregis的錢包允許客戶創建多個地址，亦可以隨時更改錢包的預設付款及收款地址。詳細操作步驟可參考[這裡](../../../transaction_and_risk-control/address_book.md#tian-jia-di-zhi)。
+可以，Cregis的钱包允许客户创建多个地址，亦可以随时更改钱包的默认付款及收款地址。详细操作步骤可参考[这里](../../../transaction-riskcontrol/address_book.md)。
 
-<figure><img src="../../../.gitbook/assets/image (1239).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1177).png" alt=""><figcaption></figcaption></figure>
+
