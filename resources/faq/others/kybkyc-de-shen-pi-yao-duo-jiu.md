@@ -1,3 +1,3 @@
-# KYB/KYC的審批要多久？
+# KYB/KYC 的审批要多久？
 
-一般審批時間需要2－3個工作天，如有任何問題可隨時透過 <mark style="color:green;">**support@cregis.com**</mark> 聯繫我們，我們將盡快為您提供協助。
+一般审批时间需要 2－3 个工作日，如有任何问题可随时通过 **support@cregis.com** 联系我们，我们将尽快为您提供协助。
