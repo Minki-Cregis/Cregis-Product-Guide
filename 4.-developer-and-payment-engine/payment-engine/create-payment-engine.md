@@ -61,7 +61,7 @@
 
 
 
-11. After the configuration is complete, the Payment Engine is ready for use. Please refer to [this development document](https://developer.cregis.com/api-reference/request-apis/payment/payment-engine-create) for the technical documentation.
+11. After the configuration is complete, the Payment Engine is ready for use. Please refer to [this development document](https://developers.cregis.com/en/payment-engine-business-flow/) for the technical documentation.
 
 
 
