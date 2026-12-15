@@ -1,7 +1,7 @@
-# 如何設置審批流程？
+# 如何设置审批流程？
 
-目前審批流程需要透過策略中心進行設定，用戶可設定於特定條件下的出款必需通過審批流程才可以進行簽名。
+目前审批流程需要通过策略中心进行设置，用户可配置在特定条件下，出款必须经过审批流程后才能进行签名。
 
-此功能屬收費功能並只開放給商業版及企業版的團隊。如需開通此收費功能，可參考[這裡](../../../accountmanagement/bill_and_payment/feature_activation.md)。如已經開通功能，則可以參考[策略中心](../../../transaction_and_risk-control/policy_engine.md)進行相關設定。
+此功能为收费功能，仅对商业版和企业版团队开放。如需开通此功能，请参考[这里](../../../accountmanagement/bill_and_payment/feature_activation.md)。如已开通功能，可参考[策略中心](../../../transaction-riskcontrol/policy_engine.md)进行相关设置。
 
-<figure><img src="../../../.gitbook/assets/image (1275).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1208).png" alt=""><figcaption></figcaption></figure>
