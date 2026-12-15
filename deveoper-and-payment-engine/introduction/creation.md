@@ -61,7 +61,7 @@
 
 
 
-11. 完成配置後，支付引擎即可使用，技術文檔請參考[此開發文件](https://developer-cn.cregis.com/api-reference/request-apis/payment/payment-engine-create)。<br>
+11. 完成配置後，支付引擎即可使用，技術文檔請參考[此開發文件](https://developers.cregis.com/zh/payment-engine-business-flow/)。<br>
 
 
 
