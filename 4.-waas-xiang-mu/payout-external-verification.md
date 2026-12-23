@@ -1,66 +1,68 @@
-# 提幣外部驗證
+# 提币外部验证
 
-提幣外部驗證用於在提幣申請（錢包提幣和子地址提幣）進入Cregis審批流程前，增加一層由客户業務系統控制的審核環節。
+提币外部验证用于在提币申请（钱包提币和子地址提币）进入Cregis审批流程前，增加一层由客户业务系统控制的审核环节。
 
-開啓該功能後，當用户發起提幣申請時，系統不會立即執行提幣審批/簽名，而是先將提幣申請通過回調接口發送至客户配置的外部驗證系統。客户可結合自身的業務規則、風控策略或審批流程對提幣申請進行審核，並將審核結果返回至 Cregis。
+开启该功能后，当用户发起提币申请时，系统不会立即执行提币审批/签名，而是先将提币申请通过回调接口发送至客户配置的外部验证系统。客户可结合自身的业务规则、风控策略或审批流程对提币申请进行审核，并将审核结果返回至 Cregis。
 
-Cregis將根據審核結果繼續處理提幣申請：
+Cregis将根据审核结果继续处理提币申请：
 
-* 審核通過（ok）：繼續執行後續提幣流程。
-* 審核拒絕（deny）：終止本次提幣申請，不再進行簽名和鏈上廣播。
+* **审核通过（ok）**：继续执行后续提币流程。
+* **审核拒绝（deny）**：终止本次提币申请，不再进行签名和链上广播。
 
-通過提幣外部驗證，企業可將 Cregis WaaS 與內部審批、風控或合規系統集成，實現提幣業務的自定義審核流程，進一步提升資金安全性和風險管控能力。
+通过提币外部验证，企业可将 Cregis WaaS 与内部审批、风控或合规系统集成，实现提币业务的自定义审核流程，进一步提升资金安全性和风险管控能力。
 
-## **開啓提幣外部驗證**
+## **开启提币外部验证**
 
-登錄Cregis 客户端進入WaaS項目 > 設置 > 回調設置頁面，點擊提幣外部驗證「開啓」按鈕
+登录Cregis 客户端进入WaaS项目 > 设置 > 回调设置页面，点击提币外部验证「开启」按钮
 
-<figure><img src="../../.gitbook/assets/image (1200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1072).png" alt=""><figcaption></figcaption></figure>
 
-彈出開啓提幣外部驗證提示彈窗，點擊「確定」按鈕
+\
+弹出开启提币外部验证提示弹窗，点击「确定」
 
-<figure><img src="../../.gitbook/assets/image (1201).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1073).png" alt=""><figcaption></figcaption></figure>
 
-進入配置回調URL頁面，輸入或粘貼要接收提幣回調的URL，然後點擊「測試連接」按鈕
+按钮进入配置回调URL页面，输入或粘贴要接收提币回调的URL，然后点击「测试连接」按钮
 
-<figure><img src="../../.gitbook/assets/image (1202).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1074).png" alt=""><figcaption></figcaption></figure>
 
-系統將會嘗試與您的URL地址進行通信測試，測試成功則提示“測試成功，伺服器響應正常。”，然後點擊「確定」按鈕
+系统将会尝试与您的URL地址进行通信测试，测试成功则提示“测试成功，服务器响应正常。”，然后点击「确定」按钮
 
-<figure><img src="../../.gitbook/assets/image (1203).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1075).png" alt=""><figcaption></figcaption></figure>
 
-完成身份驗證，則開啓成功
+完成身份验证，则开启成功
 
-<figure><img src="../../.gitbook/assets/image (1204).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1076).png" alt=""><figcaption></figcaption></figure>
 
-## **修改回調URL**
+## **修改回调URL**
 
-登錄Cregis 客户端進入WaaS項目 > 設置 > 回調設置頁面，點擊提幣外部驗證「編輯」按鈕
+登录Cregis 客户端进入WaaS项目 > 设置 > 回调设置页面，点击提币外部验证「编辑」按钮
 
-<figure><img src="../../.gitbook/assets/image (1206).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1077).png" alt=""><figcaption></figcaption></figure>
 
-進入配置回調URL頁面，輸入或粘貼要修改的回調URL，然後點擊「測試連接」按鈕
+进入配置回调URL页面，输入或粘贴要修改的回调URL，然后点击「测试连接」按钮
 
-<figure><img src="../../.gitbook/assets/image (1207).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1078).png" alt=""><figcaption></figcaption></figure>
 
-系統將會嘗試與您的URL地址進行通信測試，測試成功則提示“測試成功，伺服器響應正常。”，然後點擊「確定」按鈕
+系统将会尝试与您的URL地址进行通信测试，测试成功则提示“测试成功，服务器响应正常。”，然后点击「确定」按钮
 
-<figure><img src="../../.gitbook/assets/image (1208).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1079).png" alt=""><figcaption></figcaption></figure>
 
-完成身份驗證，點擊「確定」按鈕，修改成功
+完成身份验证，点击「确定」按钮，修改成功
 
-<figure><img src="../../.gitbook/assets/image (1209).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1080).png" alt=""><figcaption></figcaption></figure>
 
-## **關閉提幣外部驗證**
+## **关闭提币外部验证**
 
-登錄Cregis 客户端進入WaaS項目 > 設置 > 回調設置頁面，點擊提幣外部驗證「關閉」按鈕
+登录Cregis 客户端进入WaaS项目 > 设置 > 回调设置页面，点击提币外部验证「关闭」按钮
 
-<figure><img src="../../.gitbook/assets/image (1210).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1081).png" alt=""><figcaption></figcaption></figure>
 
-彈出關閉提幣外部驗證提示彈窗，點擊「確定」按鈕
+弹出关闭提币外部验证提示弹窗，点击「确定」按钮
 
-<figure><img src="../../.gitbook/assets/image (1211).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1082).png" alt=""><figcaption></figcaption></figure>
 
-完成身份驗證，點擊「確定」按鈕，關閉成功
+完成身份验证，点击「确定」按钮，关闭成功
 
-<figure><img src="../../.gitbook/assets/image (1212).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1083).png" alt=""><figcaption></figcaption></figure>
+

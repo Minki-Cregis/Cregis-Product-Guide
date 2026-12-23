@@ -1,8 +1,8 @@
-# 聯繫我們
+# 联系我们
 
-## **Cregis Support – 隨時為您服務**
+## **Cregis Support – 随时为您服务**
 
-我們致力於為每一位用戶提供優質的支援服務，無論何時何地，Cregis Support 團隊都將隨時待命，解答您的疑問，協助解決問題。法定節假日期間服務時間將有所調整，具體以官網公告為準。
+我们致力于为每一位用户提供优质的支持服务，无论何时何地，Cregis Support 团队都将随时待命，解答您的疑问，协助解决问题。法定节假日期间服务时间将有所调整，具体以官网公告为准。
 
-若需幫助，請隨時透過 <mark style="color:green;">**support@cregis.com**</mark> 聯繫我們，我們將盡快為您提供協助。Cregis Support，您的信賴夥伴！
+若需帮助，请随时通过 <mark style="color:green;">**support@cregis.com**</mark> 联系我们，我们将尽快为您提供协助。Cregis Support，您的信赖伙伴！
 

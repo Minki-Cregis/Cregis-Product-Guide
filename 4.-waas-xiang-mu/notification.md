@@ -1,21 +1,21 @@
-# 通知設置
+# 通知设置
 
-用戶可自行設置項目的通知，目前只有以下的操作類別可以進行通知配置：
+用户可自行设置项目的通知，目前只有以下的操作类别可以进行通知配置：
 
-1. 異常回調：系統自動回調失敗時
-2. 啟用／禁用項目：當系統啟用或禁用項目時
-3. 重置API Key：重置項目API Key時
+1. 异常回调：系统自动回调失败时
+2. 启用／禁用项目：当系统启用或禁用项目时
+3. 重置API Key：重置项目API Key时
 
 
 
-用戶可以先選擇需要設置的類別並點擊啟用。
+用户可以先选择需要设置的类别并点击启用
 
-<figure><img src="../../.gitbook/assets/image (751).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
 
-然後把滑鼠放置到下方時可以點擊編輯。
+然后把鼠标放置到下方时可以点击编辑
 
-<figure><img src="../../.gitbook/assets/image (752).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (129).png" alt=""><figcaption></figcaption></figure>
 
-接著右方會有彈出設置空間，用戶可從團隊中選擇需要添加的用戶。
+然后右方会有弹出设置空间，用户可从团队中选择需要添加的用户。
 
-<figure><img src="../../.gitbook/assets/image (753).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (130).png" alt=""><figcaption></figcaption></figure>

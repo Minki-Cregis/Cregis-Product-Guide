@@ -1,12 +1,11 @@
-# 配置IP白名單
+# 配置IP白名单
 
-為確保請求的安全性，需獲取Cregis API服務器的IP地址並將其添加到IP白名單中。Cregis API僅允許白名單中的IP地址訪問。
+为确保请求的安全性，需获取Cregis API服务器的IP地址并将其添加到IP白名单中。Cregis API仅允许白名单中的IP地址访问。
 
-選擇您創建的項目並點擊“項目”進入API界面。
+选择您创建的项目并点击“API”进入API界面。
 
-<figure><img src="../../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
 
-在“IP白名單”中，點擊“新增組”，輸入IP地址並點擊“保存”，然後使用Google驗證2FA進行身份驗證。
+在“IP白名单”中，点击“创建组”，输入IP地址并点击“保存”，然后使用Google验证2FA进行身份验证。
 
-<figure><img src="../../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>

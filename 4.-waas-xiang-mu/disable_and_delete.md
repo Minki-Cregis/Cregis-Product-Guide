@@ -1,21 +1,19 @@
-# 禁用及刪除項目
+# 禁用及删除项目
 
-用戶在刪除項目前需要先禁用地址，您可以參考以下操作找到入口。
+用户在删除项目前需要先禁用地址，您可以参考以下操作找到入口。
 
-<figure><img src="../../.gitbook/assets/image (754).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (118).png" alt=""><figcaption></figcaption></figure>
 
-點擊禁用後會有提示視窗，確認完成需要進行Google驗證。
+点击禁用后会弹出提示窗口，确认完成后需进行 Google 验证。
 
-<figure><img src="../../.gitbook/assets/image (755).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (151).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (707).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (152).png" alt=""><figcaption></figcaption></figure>
 
-成功禁用後可看禁用標籤，然後可以根據以下操作找到刪除項目的入口。
+成功禁用后，您可以看到禁用标签，然后进到设置后滚动到最底可看到"删除项目"。<br>
 
-<mark style="color:green;">**請注意刪除後數據是不可恢復的，刪除後即釋放了該項目所使用的地址數。**</mark>
+<figure><img src="../../.gitbook/assets/image (121).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (708).png" alt=""><figcaption></figcaption></figure>
+<mark style="color:green;">**请注意，删除后数据是不可恢复的，同时删除操作会释放该项目所使用的地址数。**</mark>
 
-點擊刪除後會有提示視窗，確認後需進行Google驗證，驗證後即完成刪除。
-
-<figure><img src="../../.gitbook/assets/image (709).png" alt=""><figcaption></figcaption></figure>
+点击删除后会弹出提示窗口，确认后需进行 Google 验证，验证完成后即成功删除。

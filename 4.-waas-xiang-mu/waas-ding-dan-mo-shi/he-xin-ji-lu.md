@@ -1,120 +1,120 @@
 ---
-description: 本章說明 Cregis 客戶端在 WaaS 訂單模式下的各類記錄頁面。除另有說明外，每個記錄頁面均支援相同的核心操作。
+description: 本章说明 Cregis 客户端在 WaaS 订单模式下的各类记录页面。除另有说明外，每个记录页面均支援相同的核心操作。
 ---
 
-# 核心記錄
+# 核心记录
 
-1. 訂單記錄 - 當「建立訂單」API 回傳有效資料時，即會建立一筆記錄。<br>
-   1.  訂單記錄：如需查看訂單記錄，請在 WaaS 訂單模式下點擊「訂單記錄」。
+1. 订单记录 - 当「创建订单」API 回传有效数据时，即会建立一笔记录。<br>
+   1.  订单记录：如需查看订单记录，请在 WaaS 订单模式下点击「订单记录」。
 
-       <figure><img src="../../../.gitbook/assets/image (1376).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1326).png" alt=""><figcaption></figcaption></figure>
 
 
-   2.  查看詳情：您可以點擊該筆記錄查看訂單詳情包括訂單資訊及相關的付款、退款與轉賬資訊。
+   2.  查看详情：您可以点击该笔记录查看订单详情包括订单资讯及相关的付款、退款与转账资讯。
 
-       <figure><img src="../../../.gitbook/assets/image (1377).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1327).png" alt=""><figcaption></figcaption></figure>
 
 
-   3.  篩選：使用右上角的「篩選」圖示篩選訂單記錄（例如按狀態、幣種或創建時間）。
+   3.  筛选：使用右上角的「筛选」图示筛选订单记录（例如按状态、币种或创建时间）。
 
-       <figure><img src="../../../.gitbook/assets/image (1378).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1328).png" alt=""><figcaption></figcaption></figure>
 
 
-   4.  時區：點擊表頭顯示的時區，即可切換顯示時區。
+   4.  时区：点击表头显示的时区，即可切换显示时区。
 
-       <figure><img src="../../../.gitbook/assets/image (1380).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1329).png" alt=""><figcaption></figcaption></figure>
 
 
-   5.  導出：使用右上角的「導出」圖示導出訂單記錄。導出結果按步驟 3 所設的條件篩選，時區則跟隨步驟 4。
+   5.  导出：使用右上角的「导出」图示导出订单记录。导出结果按步骤 3 所设的条件筛选，时区则跟随步骤 4。
 
-       <figure><img src="../../../.gitbook/assets/image (1381).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1330).png" alt=""><figcaption></figcaption></figure>
 
 
-   6.  匯總：當篩選條件為特定幣種時，右下角會顯示部分支付、已完成支付及已轉賬金額的總數。
+   6.  汇总：当筛选条件为特定币种时，右下角会显示部分支付、已完成支付及已转账金额的总数。
 
-       <figure><img src="../../../.gitbook/assets/image (1382).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1331).png" alt=""><figcaption></figcaption></figure>
 
 
-2. 批量轉賬單記錄 - 當訂單滿足轉賬規則時（第一頁第五部分），即會建立一筆記錄。<br>
-   1.  批量轉賬單記錄：如需查看批量轉賬單記錄，請在 WaaS 訂單模式下點擊「批量轉賬單記錄」。
+2. 批量转账单记录 - 当订单满足转账规则时（第一页第五部分），即会建立一笔记录。<br>
+   1.  批量转账单记录：如需查看批量转账单记录，请在 WaaS 订单模式下点击「批量转账单记录」。
 
-       <figure><img src="../../../.gitbook/assets/image (1383).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1332).png" alt=""><figcaption></figcaption></figure>
 
 
-   2.  查看詳情：點擊記錄查看批量轉賬單詳情，同時可查看每條轉賬單記錄。轉賬單是其同一收款地址的訂單歸為一組。
+   2.  查看详情：点击记录查看批量转账单详情，同时可查看每条转账单记录。转账单是其同一收款地址的订单归为一组。
 
-       <figure><img src="../../../.gitbook/assets/image (1384).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1333).png" alt=""><figcaption></figcaption></figure>
 
 
-   3.  篩選：使用右上角的「篩選」圖示篩選批量轉賬單記錄（例如按狀態、幣種或創建時間）。
+   3.  筛选：使用右上角的「筛选」图示筛选批量转账单记录（例如按状态、币种或创建时间）。
 
-       <figure><img src="../../../.gitbook/assets/image (1385).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1334).png" alt=""><figcaption></figcaption></figure>
 
 
-   4.  時區：點擊表頭顯示的時區，即可切換顯示時區。
+   4.  时区：点击表头显示的时区，即可切换显示时区。
 
-       <figure><img src="../../../.gitbook/assets/image (1386).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1335).png" alt=""><figcaption></figcaption></figure>
 
 
-   5.  導出：使用右上角的「導出」圖示導出批量轉賬單記錄。導出結果按步驟 3 所設的條件篩選，時區則跟隨步驟 4。
+   5.  导出：使用右上角的「导出」图示导出批量转账单记录。导出结果按步骤 3 所设的条件筛选，时区则跟随步骤 4。
 
-       <figure><img src="../../../.gitbook/assets/image (1387).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1336).png" alt=""><figcaption></figcaption></figure>
 
 
-   6.  匯總：當篩選條件為特定幣種時，右下角會顯示轉賬失敗、轉賬中及已轉賬金額的總數。
+   6.  汇总：当筛选条件为特定币种时，右下角会显示转账失败、转账中及已转账金额的总数。
 
-       <figure><img src="../../../.gitbook/assets/image (1388).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1337).png" alt=""><figcaption></figcaption></figure>
 
 
-3. 異常支付單記錄 - 當在付款觸發 AML 規則時或付款已完成但無法匹配任何訂單收款邏輯時建立。<br>
-   1.  異常支付單記錄：如需查看異常支付單記錄，請在 WaaS 訂單模式下點擊「異常支付單記錄」。
+3. 异常支付单记录 - 当在付款触发 AML 规则时或付款已完成但无法匹配任何订单收款逻辑时建立。<br>
+   1.  异常支付单记录：如需查看异常支付单记录，请在 WaaS 订单模式下点击「异常支付单记录」。
 
-       <figure><img src="../../../.gitbook/assets/image (1389).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1338).png" alt=""><figcaption></figcaption></figure>
 
 
-   2.  查看詳情：點擊記錄查看異常支付單詳情，包括收款地址、鏈上時間、原因等資訊。
+   2.  查看详情：点击记录查看异常支付单详情，包括收款地址、链上时间、原因等资讯。
 
-       <figure><img src="../../../.gitbook/assets/image (1390).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1339).png" alt=""><figcaption></figcaption></figure>
 
 
-   3.  篩選：使用右上角的「篩選」圖示篩選異常支付單記錄（例如按交易哈希、幣種或創建時間）。
+   3.  筛选：使用右上角的「筛选」图示筛选异常支付单记录（例如按交易哈希、币种或创建时间）。
 
-       <figure><img src="../../../.gitbook/assets/image (1391).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1340).png" alt=""><figcaption></figcaption></figure>
 
 
-   4.  時區：點擊表頭顯示的時區，即可切換顯示時區。
+   4.  时区：点击表头显示的时区，即可切换显示时区。
 
-       <figure><img src="../../../.gitbook/assets/image (1392).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1341).png" alt=""><figcaption></figcaption></figure>
 
 
-   5.  導出：使用右上角的「導出」圖示導出異常支付單記錄。導出結果按步驟 3 所設的條件篩選，時區則跟隨步驟 4。
+   5.  导出：使用右上角的「导出」图示导出异常支付单记录。导出结果按步骤 3 所设的条件筛选，时区则跟随步骤 4。
 
-       <figure><img src="../../../.gitbook/assets/image (1393).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1342).png" alt=""><figcaption></figcaption></figure>
 
 
-   6.  匯總：當篩選條件為特定幣種時，右下角會顯示異常支付單、已轉賬及轉賬手續費的總數。
+   6.  汇总：当筛选条件为特定币种时，右下角会显示异常支付单、已转账及转账手续费的总数。
 
-       <figure><img src="../../../.gitbook/assets/image (1394).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1343).png" alt=""><figcaption></figcaption></figure>
 
 
-   7.  自行轉賬：商戶可在 Cregis 客戶端自行轉賬異常支付。點擊「轉賬」按鈕即可發起；僅限同鏈同幣。
+   7.  自行转账：商户可在 Cregis 客户端自行转账异常支付。点击「转账」按钮即可发起；仅限同链同币。
 
-       <figure><img src="../../../.gitbook/assets/image (1395).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1344).png" alt=""><figcaption></figcaption></figure>
 
 
-   8.  收款地址及備註：商戶可手動輸入轉賬的收款地址，並為該筆轉賬設定備註。
+   8.  收款地址及备注：商户可手动输入转账的收款地址，并为该笔转账设定备注。
 
-       <figure><img src="../../../.gitbook/assets/image (1396).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1345).png" alt=""><figcaption></figcaption></figure>
 
 
-   9.  服務費率：如 Cregis 團隊已為您的項目設定費率，所有幣種均採用相同費率；否則預設費率為 1%。\
-       最低服務費：如待轉賬的幣種與您已設定的轉賬幣種一致，最低費用將與「設定」→「收款及轉賬」頁面所示的標準收費相同。如 Cregis 團隊已為您的帳戶減免最低服務費，此處亦不收取最低費用。否則，最低費用按下表幣種而定；未列入表中的幣種，按等值 1 USD 收取（以 CoinMarketCap 即時匯率換算）。
+   9.  服务费率：如 Cregis 团队已为您的项目设定费率，所有币种均采用相同费率；否则预设费率为 1%。\
+       最低服务费：如待转账的币种与您已设定的转账币种一致，最低费用将与「设定」→「收款及转账」页面所示的标准收费相同。如 Cregis 团队已为您的帐户减免最低服务费，此处亦不收取最低费用。否则，最低费用按下表币种而定；未列入表中的币种，按等值 1 USD 收取（以 CoinMarketCap 即时汇率换算）。
 
-       <figure><img src="../../../.gitbook/assets/image (1397).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1346).png" alt=""><figcaption></figcaption></figure>
 
 
 
-| 幣種                                                                                                   | 最低交易手續費     |
+| 币种                                                                                                   | 最低交易手续费     |
 | ---------------------------------------------------------------------------------------------------- | ----------- |
 | USDT-TRC20, USDT-ERC20                                                                               | 1 USDT      |
 | USDT-BEP20, USDT-Solana, USDT-Polygon, USDT-Avalanche-C, USDT-Arbitrum One                           | 0.5 USDT    |
@@ -126,61 +126,61 @@ description: 本章說明 Cregis 客戶端在 WaaS 訂單模式下的各類記�
 | Ethereum, Base, Arbitrum One, Optimism                                                               | 0.0002 ETH  |
 | Bitcoin                                                                                              | 0.00001 BTC |
 
-請注意：<br>
+请注意：<br>
 
-* 僅異常支付單與 AML 不相符時才可在客戶端進行轉賬。如與 AML 有關，請聯絡 Cregis 支援團隊。<br>
-* 如交易手續費大於或等於異常支付單金額，將不允許轉賬。
-
-
-
-4. 退款記錄 - 當已收的款項不符合所提交訂單要求時建立<br>
-   1.  退款單記錄：如需查看退款單記錄，請在 WaaS 訂單模式下點擊「退款單記錄」。
-
-       <figure><img src="../../../.gitbook/assets/image (1398).png" alt=""><figcaption></figcaption></figure>
-
-
-   2.  查看詳情：點擊記錄查看退款單詳情，包括退款類型、原因等資訊。
-
-       <figure><img src="../../../.gitbook/assets/image (1399).png" alt=""><figcaption></figcaption></figure>
-
-
-   3.  篩選：使用右上角的「篩選」圖示篩選退款單記錄（例如按訂單號、退款原因或退款類型）。
-
-       <figure><img src="../../../.gitbook/assets/image (1400).png" alt=""><figcaption></figcaption></figure>
-
-
-   4.  時區：點擊表頭顯示的時區，即可切換顯示時區。
-
-       <figure><img src="../../../.gitbook/assets/image (1401).png" alt=""><figcaption></figcaption></figure>
-
-
-   5.  導出：使用右上角的「導出」圖示導出退款單記錄。導出結果按步驟 3 所設的條件篩選，時區則跟隨步驟 4。
-
-       <figure><img src="../../../.gitbook/assets/image (1402).png" alt=""><figcaption></figcaption></figure>
-
-
-   6.  匯總：當篩選條件為特定幣種時，右下角會顯示退款單、已退款及退款手續費的總數。
-
-       <figure><img src="../../../.gitbook/assets/image (1403).png" alt=""><figcaption></figcaption></figure>
-
-
-   7.  自行退款：商戶可在 Cregis 客戶端自行退款。點擊「退款」按鈕即可發起；僅限同鏈同幣。
-
-       <figure><img src="../../../.gitbook/assets/image (1404).png" alt=""><figcaption></figcaption></figure>
-
-
-   8.  收款地址及備註：商戶可手動輸入退款的收款地址，並為該筆退款設定備註。
-
-       <figure><img src="../../../.gitbook/assets/image (1405).png" alt=""><figcaption></figcaption></figure>
-
-
-   9.  退款固定手續費：僅收取固定費用，按下表幣種而定：
-
-       <figure><img src="../../../.gitbook/assets/image (1406).png" alt=""><figcaption></figcaption></figure>
+* 仅异常支付单与 AML 不相符时才可在客户端进行转账。如与 AML 有关，请联络 Cregis 支援团队。<br>
+* 如交易手续费大于或等于异常支付单金额，将不允许转账。
 
 
 
-| 幣種                                                                                                   | 退款固定手續費     |
+4. 退款记录 - 当已收的款项不符合所提交订单要求时建立<br>
+   1.  退款单记录：如需查看退款单记录，请在 WaaS 订单模式下点击「退款单记录」。
+
+       <figure><img src="../../.gitbook/assets/image (1347).png" alt=""><figcaption></figcaption></figure>
+
+
+   2.  查看详情：点击记录查看退款单详情，包括退款类型、原因等资讯。
+
+       <figure><img src="../../.gitbook/assets/image (1348).png" alt=""><figcaption></figcaption></figure>
+
+
+   3.  筛选：使用右上角的「筛选」图示筛选退款单记录（例如按订单号、退款原因或退款类型）。
+
+       <figure><img src="../../.gitbook/assets/image (1349).png" alt=""><figcaption></figcaption></figure>
+
+
+   4.  时区：点击表头显示的时区，即可切换显示时区。
+
+       <figure><img src="../../.gitbook/assets/image (1350).png" alt=""><figcaption></figcaption></figure>
+
+
+   5.  导出：使用右上角的「导出」图示导出退款单记录。导出结果按步骤 3 所设的条件筛选，时区则跟随步骤 4。
+
+       <figure><img src="../../.gitbook/assets/image (1351).png" alt=""><figcaption></figcaption></figure>
+
+
+   6.  汇总：当筛选条件为特定币种时，右下角会显示退款单、已退款及退款手续费的总数。
+
+       <figure><img src="../../.gitbook/assets/image (1352).png" alt=""><figcaption></figcaption></figure>
+
+
+   7.  自行退款：商户可在 Cregis 客户端自行退款。点击「退款」按钮即可发起；仅限同链同币。
+
+       <figure><img src="../../.gitbook/assets/image (1353).png" alt=""><figcaption></figcaption></figure>
+
+
+   8.  收款地址及备注：商户可手动输入退款的收款地址，并为该笔退款设定备注。
+
+       <figure><img src="../../.gitbook/assets/image (1354).png" alt=""><figcaption></figcaption></figure>
+
+
+   9.  退款固定手续费：仅收取固定费用，按下表币种而定：
+
+       <figure><img src="../../.gitbook/assets/image (1355).png" alt=""><figcaption></figcaption></figure>
+
+
+
+| 币种                                                                                                   | 退款固定手续费     |
 | ---------------------------------------------------------------------------------------------------- | ----------- |
 | USDT-TRC20, USDT-ERC20                                                                               | 1 USDT      |
 | USDT-BEP20, USDT-Solana, USDT-Polygon, USDT-Avalanche-C, USDT-Arbitrum One                           | 0.5 USDT    |
@@ -192,64 +192,64 @@ description: 本章說明 Cregis 客戶端在 WaaS 訂單模式下的各類記�
 | Ethereum, Base, Arbitrum One, Optimism                                                               | 0.0002 ETH  |
 | Bitcoin                                                                                              | 0.00001 BTC |
 
-請注意：
+请注意：
 
 
 
-* 如退款手續費大於或等於退款金額，將不允許退款。
+* 如退款手续费大于或等于退款金额，将不允许退款。
 
 
 
-5. 異常回調 - 當回調未能送達至回調網址<br>
-   1.  異常回調記錄：如需查看異常回調記錄，請在 WaaS 訂單模式下點擊「異常回調」。
+5. 异常回调 - 当回调未能送达至回调网址<br>
+   1.  异常回调记录：如需查看异常回调记录，请在 WaaS 订单模式下点击「异常回调」。
 
-       <figure><img src="../../../.gitbook/assets/image (1407).png" alt=""><figcaption></figcaption></figure>
-
-
-   2.  查看詳情：點擊記錄查看回調詳情、支付信息及錢包提幣等資訊。
-
-       <figure><img src="../../../.gitbook/assets/image (1408).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1356).png" alt=""><figcaption></figcaption></figure>
 
 
-   3.  篩選：使用右上角的「篩選」圖示篩選異常回調記錄（例如按回調網址、回調時間等）。
+   2.  查看详情：点击记录查看回调详情、支付信息及钱包提币等资讯。
 
-       <figure><img src="../../../.gitbook/assets/image (1409).png" alt=""><figcaption></figcaption></figure>
-
-
-   4.  時區：點擊表頭顯示的時區，即可切換顯示時區。
-
-       <figure><img src="../../../.gitbook/assets/image (1410).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1357).png" alt=""><figcaption></figcaption></figure>
 
 
-   5.  重試或忽略：商戶可對單筆回調執行重試或忽略；亦可在左側點選對多筆回調執行批量重試或批量忽略。
+   3.  筛选：使用右上角的「筛选」图示筛选异常回调记录（例如按回调网址、回调时间等）。
 
-       <figure><img src="../../../.gitbook/assets/image (1411).png" alt=""><figcaption></figcaption></figure>
-
-
-   6.  以新回調網址重試：如商戶想更改某一筆回調網址，可點擊該記錄上的「重試」，再輸入。
-
-       <figure><img src="../../../.gitbook/assets/image (1412).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1358).png" alt=""><figcaption></figcaption></figure>
 
 
-6. 歷史回調 - 當回調已成功送達至回調網址<br>
-   1.  歷史回調記錄：如需查看歷史回調記錄，請在 WaaS 訂單模式下點擊「歷史回調」。
+   4.  时区：点击表头显示的时区，即可切换显示时区。
 
-       <figure><img src="../../../.gitbook/assets/image (1413).png" alt=""><figcaption></figcaption></figure>
-
-
-   2.  查看詳情：點擊記錄查看回調詳情、支付信息及錢包提幣等資訊。
-
-       <figure><img src="../../../.gitbook/assets/image (1414).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1359).png" alt=""><figcaption></figcaption></figure>
 
 
-   3.  篩選：使用右上角的「篩選」圖示篩選歷史回調記錄（例如按回調網址、回調時間等）。
+   5.  重试或忽略：商户可对单笔回调执行重试或忽略；亦可在左侧点选对多笔回调执行批量重试或批量忽略。
 
-       <figure><img src="../../../.gitbook/assets/image (1415).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1360).png" alt=""><figcaption></figcaption></figure>
 
 
-   4.  時區：點擊表頭顯示的時區，即可切換顯示時區。
+   6.  以新回调网址重试：如商户想更改某一笔回调网址，可点击该记录上的「重试」，再输入。
 
-       <figure><img src="../../../.gitbook/assets/image (1416).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (1361).png" alt=""><figcaption></figcaption></figure>
+
+
+6. 历史回调 - 当回调已成功送达至回调网址<br>
+   1.  历史回调记录：如需查看历史回调记录，请在 WaaS 订单模式下点击「历史回调」。
+
+       <figure><img src="../../.gitbook/assets/image (1362).png" alt=""><figcaption></figcaption></figure>
+
+
+   2.  查看详情：点击记录查看回调详情、支付信息及钱包提币等资讯。
+
+       <figure><img src="../../.gitbook/assets/image (1366).png" alt=""><figcaption></figcaption></figure>
+
+
+   3.  筛选：使用右上角的「筛选」图示筛选历史回调记录（例如按回调网址、回调时间等）。
+
+       <figure><img src="../../.gitbook/assets/image (1364).png" alt=""><figcaption></figcaption></figure>
+
+
+   4.  时区：点击表头显示的时区，即可切换显示时区。
+
+       <figure><img src="../../.gitbook/assets/image (1365).png" alt=""><figcaption></figcaption></figure>
 
 
 

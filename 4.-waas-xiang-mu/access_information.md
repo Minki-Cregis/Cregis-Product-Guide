@@ -1,9 +1,11 @@
-# 查詢API接入信息
+# 查询API接入信息
 
-要訪問Cregis API，您需要使用項目API密鑰、網關服務器和項目編號信息。您可以在項目中查詢相應信息並提供給開發人員。
+要访问Cregis API，您需要使用项目API密钥、网关服务器和项目编号信息。您可以在项目中查询相应信息并提供给开发人员。
 
-選擇“項目”模塊並點擊“API”進入API界面。點擊API密鑰的顯示按鈕以顯示API密鑰信息。點擊右側的“複製”按鈕，分別複製API密鑰、網關服務器和項目編號信息。
+选择“API”模块并点击“API”进入API界面。点击API密钥的显示按钮以显示API密钥信息。点击右侧的“复制”按钮，分别复制API密钥、网关服务器和项目编号信息。
 
-<figure><img src="../../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
 
-<mark style="color:green;">**注意：不要輕易將項目API密鑰洩露給他人，否則可能會導致資產損失。**</mark>
+<figure><img src="../../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
+
+<mark style="color:green;">**注意：不要轻易将项目API密钥泄露给他人，否则可能会导致资产损失。**</mark>
