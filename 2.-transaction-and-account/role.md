@@ -66,7 +66,7 @@ Configure access levels by assigning these permissions to different team roles.
 
 <table><thead><tr><th width="239.03125">Permission</th><th>Definition</th></tr></thead><tbody><tr><td>View</td><td>Allows viewing the Application Marketplace</td></tr><tr><td>Manage Applications</td><td>Allows managing permissions for individual applications</td></tr></tbody></table>
 
-Please note that editing permissions for applications within the Application Marketplace needs to be done separately on the[ <mark style="color:green;">**Application Management**</mark> ](../5.-marketplace/manage-applications.md)page.
+Please note that editing permissions for applications within the Application Marketplace needs to be done separately on the[ <mark style="color:green;">**Application Management**</mark> ](../7.-marketplace/manage-applications.md)page.
 
 ## **Manual**
 

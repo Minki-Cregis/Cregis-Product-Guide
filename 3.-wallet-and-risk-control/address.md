@@ -32,7 +32,7 @@ There are currently five tags available for address:
 * **SegWit (Compatible)\***: This address is in the SegWit (Compatible) format, which is only available for BTC address.
 * **SegWit (Native)\***: This address is in the SegWit (Native) format, which is only available for BTC address.
 
-\*Fore more information of BTC address, you can view [here](../6.-resources-documentation-and-terms/faq/wallet-management/why-does-btc-have-different-address-formats.md).
+\*Fore more information of BTC address, you can view [here](../8.-resources-documentation-and-terms/faq/wallet-management/why-does-btc-have-different-address-formats.md).
 
 ## Address Resource
 

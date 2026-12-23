@@ -1,10 +1,10 @@
-# WaaS
+# Introduction
 
 Cregis offers a standardized API that allows enterprises to seamlessly integrate our wallet into their applications, ensuring a smooth user experience and efficient operations. With Wallet as a Service (WaaS), businesses can provide digital wallet services without the need to build or maintain their own wallet infrastructure, simplifying implementation and reducing development costs.
 
 ## 1. Generate address
 
-<figure><img src="../../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
 
 * Through the API, enterprises can generate sub-addresses which belong to the main address owned by the enterprises.
 * These sub-addresses could be generated to their users for crypto payment receive.
@@ -14,7 +14,7 @@ Cregis offers a standardized API that allows enterprises to seamlessly integrate
 
 ## 2. Crypto Withdrawal or Payment (WaaS)
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (451).png" alt=""><figcaption></figcaption></figure>
 
 * For corporate transfers or withdrawals, it is required to operate from the Cregis enterprise wallet.
 * To ensure request security, it is necessary to request the IP address of the Cregis API server and add it to the IP whitelist. The Cregis API only grants access to IP addresses in the whitelist.
