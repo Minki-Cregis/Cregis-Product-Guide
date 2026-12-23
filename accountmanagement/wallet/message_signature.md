@@ -1,21 +1,24 @@
-# 信息签名
+# 信息簽名
 
-信息签名是一种用于保护数据安全的密码学技术。它的主要作用是确认信息的来源和完整性，防止消息在传输过程中被篡改，同时证明发送者的身份。在数字货币交易、电子合约签署和安全通讯等场景中，信息签名是不可或缺的安全保障。
+信息簽名是一種用於保護數據安全的密碼學技術。它的主要作用是確認信息的來源和完整性，防止消息在傳輸過程中被篡改，同時證明發送者的身份。在數字貨幣交易、電子合約簽署和安全通訊等場景中，信息簽名是不可或缺的安全保障。
 
-## **信息签名操作流程：**
+## 信息簽名操作流程：
 
-1.  选择好钱包后进入信息签名页面，<mark style="color:green;">**请注意Cregis 仅支持单签钱包的消息签名。**</mark><br>
+1.  選擇錢包後按以下流程進入信息簽名頁面，<mark style="color:green;">**請注意Cregis目前僅支援單簽錢包的信息簽署**</mark>。<br>
 
-    <figure><img src="../../.gitbook/assets/image (892).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (57).png" alt=""><figcaption></figcaption></figure>
 
 
 
-    <figure><img src="../../.gitbook/assets/image (893).png" alt=""><figcaption></figcaption></figure>
-2.  选择好网络及地址，然后输入签名的信息。<br>
+    <figure><img src="../../.gitbook/assets/image (56).png" alt=""><figcaption></figcaption></figure>
+2.  選擇好網絡及地址，然後輸入簽名的資訊。\
+    <br>
 
-    <figure><img src="../../.gitbook/assets/image (894).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (58).png" alt=""><figcaption></figcaption></figure>
 
-    目前 Cregis 只支持以下网络的信息签名：
+
+
+    目前Cregis只支持以下網絡的息簽名：
 
     * Bitcoin
     * Ethereum
@@ -26,9 +29,11 @@
     * Optimism
     * Base
     * Ethereum Classic<br>
-3.  输入完成后点击“签名”，然后进行身份验证。<br>
+3.  輸入完成後點擊簽名，然後進行身份驗證。
 
-    <figure><img src="../../.gitbook/assets/image (895).png" alt=""><figcaption></figcaption></figure>
-4.  验证完成后便可成功进行信息签名。签名哈希会在签名成功后的弹出窗口中显示。<mark style="color:green;">**该记录不会存储于系统中，请记得复制签名信息以备后用。**</mark><br>
 
-    <figure><img src="../../.gitbook/assets/image (896).png" alt=""><figcaption></figcaption></figure>
+
+    <figure><img src="../../.gitbook/assets/image (59).png" alt=""><figcaption></figcaption></figure>
+4.  驗證完成後便可成功進行信息簽名，簽名哈希會於簽名成功後彈出的視窗上顯示，<mark style="color:green;">**此記錄將不會儲存於系統中，請記得複製簽名信息。**</mark><br>
+
+    <figure><img src="../../.gitbook/assets/image (61).png" alt=""><figcaption></figcaption></figure>

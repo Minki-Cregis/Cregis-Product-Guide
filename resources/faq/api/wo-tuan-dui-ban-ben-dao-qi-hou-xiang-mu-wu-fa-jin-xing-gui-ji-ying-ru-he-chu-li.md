@@ -1,5 +1,5 @@
-# 我团队版本到期后项目无法进行归集，应如何处理？
+# 我團隊版本到期後項目無法進行歸集應如何處理？
 
-您可在项目中找到该地址，然后进行手动发送。
+您可於項目找到該地址，然後進行手動發送。
 
-<figure><img src="../../../.gitbook/assets/image (1199).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1264).png" alt=""><figcaption></figcaption></figure>

@@ -1,28 +1,26 @@
-# 创建项目
+# 創建項目
 
-1.  点击"WaaS项目"进入项目页面。首次使用项目时，点击"创建"按钮。<br>
+1.  點擊“WaaS項目”模塊進入項目頁面。首次使用項目時，點擊“創建”按鈕。<br>
 
-    <figure><img src="../../.gitbook/assets/image (832).png" alt=""><figcaption></figcaption></figure>
-2.  “创建项目”界面将弹出在右侧。输入项目名称并选择项目所需的接口类型，可以同时开启多种接口类型。您可以[在此](https://support.cregis.com/zh-cn/api/jie-kou-zhong-lei)查看API接口类型的详细信息。<br>
+    <figure><img src="../../.gitbook/assets/image (969).png" alt=""><figcaption></figcaption></figure>
+2.  “創建項目”界面將彈出在右側。輸入項目名稱並選擇項目所需的接口類型，可以同時開啟多種接口類型。您可以[在此](/broken/pages/2IB8yzokwHvW3bO2zZ4Z)查看API接口類型的詳細信息。<br>
 
-    <figure><img src="../../.gitbook/assets/image (833).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (970).png" alt=""><figcaption></figcaption></figure>
+
+    <br>
+
+    <figure><img src="../../.gitbook/assets/image (971).png" alt=""><figcaption></figcaption></figure>
+
+*   啟用 **生成子地址** 類型後，您需要選擇錢包，所有生成的子地址都將屬於該錢包。<br>
+
+    <figure><img src="../../.gitbook/assets/image (972).png" alt=""><figcaption></figcaption></figure>
+* 啟用 **提幣** 類型後，系統會建議您為API提款建立策略，為資產安全多加一層保障。若未配置策略，所有提款請求將直接進入簽名流程。
+*   另外，使用者需要配置該項目的出款錢包，您可以選擇多於一個出款錢包，並再選擇預設錢包。API提幣時可以指定出款地址，若沒有指定則會直接使用預設出款錢包裡設定好的預設出款地址進行出款。<br>
+
+    <figure><img src="../../.gitbook/assets/image (974).png" alt=""><figcaption></figcaption></figure>
 
 
 
-    <figure><img src="../../.gitbook/assets/image (834).png" alt=""><figcaption></figcaption></figure>
+3.  輸入Google 2FA驗證碼進行驗證。驗證成功後，項目將成功創建。<br>
 
-
-
-
-
-    * 启用**生成子地址**类型后，您需要选择钱包，所有生成的子地址都将属于该钱包。
-
-    <figure><img src="../../.gitbook/assets/image (835).png" alt=""><figcaption></figcaption></figure>
-
-    * 启用**提币**类型后，系统会建议您为API提款创建策略，为资产安全多加一份保障。如果未配置策略，所有提款请求将直接进入签名流程。
-    * 另外用户需要配置该项目的出款钱包，你可以选多于一个出款钱包，然后再选择默认的钱包。API提币时可以指定出款地址，如没有指定则直接使用默认出款钱包里设定好的默认出款地址进行出款。
-
-    <figure><img src="../../.gitbook/assets/image (836).png" alt=""><figcaption></figcaption></figure>
-3.  输入Google 2FA验证码进行验证。验证成功后，项目将成功创建。<br>
-
-    <figure><img src="../../.gitbook/assets/image (837).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (975).png" alt=""><figcaption></figcaption></figure>

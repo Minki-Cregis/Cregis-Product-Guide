@@ -1,4 +1,4 @@
-# 團隊API
+# 簡介
 
 團隊 API 提供團隊級資源管理能力，支持開發者通過 API 查詢和管理團隊相關數據，包括團隊賬户、錢包、賬單等信息。與 WaaS API 不同，團隊 API 基於團隊 API Key進行身份認證，僅允許訪問當前團隊下具有權限的資源，無法訪問其他團隊的數據。開發者可通過團隊 API 將團隊管理能力集成到內部業務系統，實現自動化運營、財務對賬、資產管理等場景。
 
@@ -77,5 +77,3 @@
 <figure><img src="../.gitbook/assets/image (1190).png" alt=""><figcaption></figcaption></figure>
 
 完成身份驗證，則刪除成功
-
-<figure><img src="../.gitbook/assets/image (1191).png" alt=""><figcaption></figcaption></figure>
