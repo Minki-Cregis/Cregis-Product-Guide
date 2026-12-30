@@ -86,6 +86,7 @@
 * [View Order Related Records](5.-payment-engine/view-order-related-records.md)
 * [Payment Link (Checkout Page)](5.-payment-engine/payment-link-checkout-page.md)
 * [WordPress+WooCommerce Plugin](5.-payment-engine/wordpress+woocommerce-plugin.md)
+* [WordPress+WooCommerce Plugin](5.-payment-engine/wordpress.md)
 
 ## 6. Team API
 
