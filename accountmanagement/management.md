@@ -1,45 +1,48 @@
-# 團隊管理
+# 团队管理
 
-Cregis的團隊功能提供了一套強大的工具，專為有效協作和簡化資產管理而設計。通過創建專屬的團隊空間，用戶可以更輕鬆地管理加密資產，並享有更高的控制力和監督能力，利用共享儀表板、多用戶訪問和高級風險管理工具等功能。這使得團隊成員可以安全地共同工作，並有效分配任務，實時監控資產表現。團隊功能還提供了自定義的訪問權限，確保敏感操作僅由授權人員處理，進一步提升了安全性和運營效率。
+Cregis的团队功能提供了一套强大的工具，专为有效协作和简化资产管理而设计。通过创建专属的团队空间，用户可以更轻松地管理加密资产，并享有更高的控制力和监督能力，利用共享仪表板、多用户访问和高级风险管理工具等功能。这使得团队成员可以安全地共同工作，并有效分配任务，实时监控资产表现。团队功能还提供了自定义的访问权限，确保敏感操作仅由授权人员处理，进一步提升了安全性和运营效率。
 
-## **創建團隊**
+## 创建团队
 
-您可以點擊左上角的團隊/個人空間選項，然後選擇“創建團隊”。
+您可以点击左上角的团队头像，然后选择“创建团队”。
 
-<figure><img src="../.gitbook/assets/image (635).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (840).png" alt=""><figcaption></figcaption></figure>
 
-點擊後，您將進入創建團隊頁面，您需要在對話框中輸入您的團隊名稱。請注意，團隊名稱必須為4到30個字符之間。
+点击后，您将进入创建团队页面，您需要在对话框中输入您的团队名称。请注意，团队名称必须为4到30个字符之间。
 
-<figure><img src="../.gitbook/assets/image (636).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (841).png" alt=""><figcaption></figcaption></figure>
 
-輸入團隊名稱後，將顯示創建成功的提示，系統會自動跳轉到新創建的團隊空間。
+输入团队名称后，将显示创建成功的提示，系统会自动跳转到新创建的团队空间。
 
-<figure><img src="../.gitbook/assets/image (637).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (842).png" alt=""><figcaption></figcaption></figure>
 
-現在，您可以開始使用團隊空間中的功能。
+现在，您可以开始使用团队空间中的功能。
 
-<figure><img src="../.gitbook/assets/image (638).png" alt=""><figcaption></figcaption></figure>
+## 编辑团队名称及头像
 
-## **編輯團隊名稱**
+您可以通过“管理”进入团队安全页面，点击"更多"看到"编辑企业信息"入口
 
-您可以通過“管理”進入團隊信息頁面，當鼠標懸停在團隊名稱上時，會顯示編輯圖標。
+<figure><img src="../.gitbook/assets/image (843).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (639).png" alt=""><figcaption></figcaption></figure>
+点击后您可以输入您想更改的团队名称，然后点击“保存”以应用更改。
 
-您可以輸入您想更改的團隊名稱，然後點擊“保存”以應用更改。
+<figure><img src="../.gitbook/assets/image (845).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (640).png" alt=""><figcaption></figcaption></figure>
 
-## **解散團隊**
 
-您可以通過“管理”進入團隊信息頁面，然後點擊右上角的<img src="../.gitbook/assets/image (641).png" alt="" data-size="line">按鈕，查看解散團隊的選項。
+## 解散团队
 
-<figure><img src="../.gitbook/assets/image (642).png" alt=""><figcaption></figcaption></figure>
+您可以通过“管理”进入团队安全页面，点击"更多"看到"解散团队"按钮
 
-選擇解散團隊後，將彈出確認窗口，詢問您是否確定要解散該團隊。
+<figure><img src="../.gitbook/assets/image (846).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (643).png" alt=""><figcaption></figcaption></figure>
+选择解散团队后，将弹出确认窗口，询问您是否确定要解散该团队。
 
-確認後，您需要完成Google驗證。驗證成功後，團隊將被解散。
+<figure><img src="../.gitbook/assets/image (847).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (653).png" alt=""><figcaption></figcaption></figure>
+确认后，您需要完成Google验证。验证成功后，团队将被解散。
+
+<figure><img src="../.gitbook/assets/image (848).png" alt=""><figcaption></figcaption></figure>
+
+
+

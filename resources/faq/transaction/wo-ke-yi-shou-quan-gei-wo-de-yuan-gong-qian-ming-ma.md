@@ -1,4 +1,3 @@
-# 我可以授權給我的員工簽名嗎？
+# 我可以授权给我的员工签名吗？
 
-可以，但目前只支持單簽錢包，詳細操作可參考[這裡](../../../transaction_and_risk-control/shard/#shou-quan-fen-pian-gei-ling-yi-ge-qian-bao-cheng-yuan)。
-
+可以，但目前仅支持单签钱包，详细操作可参考[这里](../../../transaction-riskcontrol/shard/#shou-quan-fen-pian-gei-ling-yi-ge-qian-bao-cheng-yuan)。

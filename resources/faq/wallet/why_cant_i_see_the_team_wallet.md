@@ -1,17 +1,15 @@
-# 為什麼我看不到團隊的錢包？
+# 为什么我看不到团队的钱包？
 
-錢包有另外獨立的權限管理，如沒有加入成為錢包成員是不可以看到錢包的。錢包創建人可以根據以下操作找到錢包權限的相關設定：
+钱包有另外独立的权限管理，如未加入成为钱包成员，则无法看到钱包。钱包创建人可以根据以下操作找到钱包权限的相关设置：\
+选择钱包后，在设置中找到钱包成员的入口。
 
-選擇錢包從在設定找到錢包成員的入口
+<figure><img src="../../../.gitbook/assets/image (1171).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (1231).png" alt=""><figcaption></figcaption></figure>
+在这里可以添加或移除钱包成员，同时可以进行编辑。
 
-這裡可進行添加或移除錢包成員，同時可進行編輯。
+<figure><img src="../../../.gitbook/assets/image (1172).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (1232).png" alt=""><figcaption></figcaption></figure>
+以下为钱包中可编辑的权限：
 
+<figure><img src="../../../.gitbook/assets/image (1173).png" alt=""><figcaption></figcaption></figure>
 
-
-以下為錢包中可編輯的權限：
-
-<figure><img src="../../../.gitbook/assets/image (1233).png" alt=""><figcaption></figcaption></figure>

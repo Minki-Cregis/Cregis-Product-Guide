@@ -1,119 +1,146 @@
-# 簽名
+# 签名
 
-當交易完成必要的審批流程後，會進入簽名階段。符合簽名條件且當前賬號具有簽名操作權限時，交易會進入協作 > 待簽名，簽名人可對交易進行簽名或駁回。Cregis 支持單筆簽名和批量簽名，幫助團隊高效處理待簽名交易。簽名完成後，可以在協作 > 已簽名中查看已經處理的簽名記錄。
+当交易完成必要的审批流程后，会进入签名阶段。符合签名条件且当前账号具有签名操作权限时，交易会进入协作 > 待签名，签名人可对交易进行签名或驳回。Cregis 支持单笔签名和批量签名，帮助团队高效处理待签名交易。签名完成后，可以在协作 > 已签名中查看已经处理的签名记录。
 
-重要提示
+**重要提示**
 
-* 如果交易的接收方地址為黑名單地址，該交易只能駁回，不允許簽名。
-* 批量簽名單次僅支持處理相同幣種的交易，不支持多幣種混合簽名。
-* 批量簽名僅支持單簽錢包發起的單筆發送交易和 API 發起的交易。
-* 多簽錢包發起的交易、Swap 應用發起的交易以及批量發送交易，暫不支持批量簽名，需要逐筆處理。
+* 如果交易的接收方地址为黑名单地址，该交易只能驳回，不允许签名。
+* 批量签名单次仅支持处理相同币种的交易，不支持多币种混合签名。
+* 批量签名仅支持单签钱包发起的单笔发送交易和 API 发起的交易。
+* 多签钱包发起的交易、Swap 应用发起的交易以及批量发送交易，暂不支持批量签名，需要逐笔处理。
 
-## **單筆簽名**
+## **单笔签名**
 
-由於單簽錢包和多簽錢包的簽名機制不同，單筆簽名需要根據交易的出款錢包類型進行處理。
+由于单签钱包和多签钱包的签名机制不同，单笔签名需要根据交易的出款钱包类型进行处理。
 
-### **單簽錢包交易簽名**
+### 单签钱包交易签名
 
-對於由單簽錢包發起的交易，只需一人就可以對交易執行簽名。進入協作 > 待簽名，找到需要處理的交易，點擊交易右側的「處理」。
+#### Cregis PC客户端
 
-<figure><img src="../../.gitbook/assets/image (1154).png" alt=""><figcaption></figcaption></figure>
+对于由单签钱包发起的交易，只需一人就可以对交易执行签名。进入协作 > 待签名，找到需要处理的交易，点击交易右侧的「处理」。
 
-進入簽名詳情後，可以查看該筆交易的詳細信息，確認交易信息後，可以根據實際情況選擇：
+<figure><img src="../../.gitbook/assets/image (1089).png" alt=""><figcaption></figcaption></figure>
 
-**簽名**：確認授權該交易執行。\
-**駁回**：拒絕該交易，不再繼續簽名。
+进入签名详情后，可以查看该笔交易的详细信息，确认交易信息后，可以根据实际情况选择：
 
-如果接收方為黑名單地址，則只能選擇駁回，無法簽名。
+**签名**：确认授权该交易执行。\
+**驳回**：拒绝该交易，不再继续签名。
 
-<figure><img src="../../.gitbook/assets/image (1155).png" alt=""><figcaption></figcaption></figure>
+如果接收方为黑名单地址，则只能选择驳回，无法签名。
 
-點擊「簽名」後，彈出礦工費彈窗，確認礦工費後，點擊「確定」。
+<figure><img src="../../.gitbook/assets/image (1090).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1156).png" alt=""><figcaption></figcaption></figure>
+点击「签名」后，弹出矿工费弹窗，确认矿工费后，点击「确定」。
 
-系統會要求進行身份驗證，輸入交易密碼並點擊「確定」。
+<figure><img src="../../.gitbook/assets/image (1091).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1157).png" alt=""><figcaption></figcaption></figure>
+系统会要求进行身份验证，输入交易密码并点击「确定」。
 
-身份驗證通過後，進入交易簽名頁面，簽名成功後，系統自動將交易廣播上鏈，並提示操作成功。
+<figure><img src="../../.gitbook/assets/image (1151).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1158).png" alt=""><figcaption></figcaption></figure>
+身份验证通过后，进入交易签名页面，签名成功后，系统自动将交易广播上链，并提示操作成功。
 
-### **多簽錢包交易簽名**
+<figure><img src="../../.gitbook/assets/image (1093).png" alt=""><figcaption></figcaption></figure>
 
-對於多簽錢包的交易需要滿足錢包配置的簽名門限，因此與單簽錢包的處理方式不同。進入協作 > 待簽名後，選擇需要處理的多簽錢包交易，點擊「處理」。
+#### Cregis手机端
 
-<figure><img src="../../.gitbook/assets/image (1159).png" alt=""><figcaption></figcaption></figure>
+您可以从首页待办页面或协作看到待签名的项目，点击后可看到该交易的详情，确认签名后可以看到矿工费预估费用。
 
-進入簽名詳情後，可以查看該筆交易的詳細信息，確認交易信息後，可以根據實際情況選擇：
+<div><figure><img src="../../.gitbook/assets/img_v3_0211n_9de2b481-f251-4999-92e8-fbc42e2deahu.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/img_v3_0211n_30ccf1c4-5a4a-41fe-ae3b-144bf27785hu.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/img_v3_0211n_4c90cfc9-48db-46d1-9aab-acfb2acfe6hu.jpg" alt=""><figcaption></figcaption></figure></div>
 
-**簽名**：確認授權該交易執行，需其他簽名人參與。\
-**駁回**：拒絕該交易，不再繼續簽名。如果接收方為黑名單地址，則只能選擇駁回，無法簽名。
+点击发送后需完成交易密码验证则签名成功。
 
-<figure><img src="../../.gitbook/assets/image (1160).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/img_v3_0211n_b58e5659-578a-4dd4-bd4d-877f8dbb7ahu.jpg" alt="" width="188"><figcaption></figcaption></figure>
 
-點擊「簽名」後，系統會要求進行身份驗證，輸入交易密碼並點擊「確定」。
+### 多签钱包交易签名
 
-<figure><img src="../../.gitbook/assets/image (1161).png" alt=""><figcaption></figcaption></figure>
+#### Cregis PC客户端
 
-身份驗證通過後，進入等待頁面，需等待錢包其他成員加入，並且滿足簽名門限後，才能完成簽名。
+对于多签钱包的交易需要满足钱包配置的签名门限，因此与单签钱包的处理方式不同。进入协作 > 待签名后，选择需要处理的多签钱包交易，点击「处理」。
 
-<figure><img src="../../.gitbook/assets/image (1162).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1104).png" alt=""><figcaption></figcaption></figure>
 
-發起交易簽名請求後，錢包的其他在線成員將會收到邀請通知，點擊「多簽邀請」。
+进入签名详情后，可以查看该笔交易的详细信息，确认交易信息后，可以根据实际情况选择：
 
-<figure><img src="../../.gitbook/assets/image (1163).png" alt=""><figcaption></figcaption></figure>
+**签名**：确认授权该交易执行，需其他签名人参与。\
+**驳回**：拒绝该交易，不再继续签名。
 
-確認交易信息後，點擊「加入」。
+如果接收方为黑名单地址，则只能选择驳回，无法签名。
 
-<figure><img src="../../.gitbook/assets/image (1164).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1105).png" alt=""><figcaption></figcaption></figure>
 
-系統會要求進行身份驗證，輸入交易密碼並點擊「確定」。
+点击「签名」后，系统会要求进行身份验证，输入交易密码并点击「确定」。
 
-<figure><img src="../../.gitbook/assets/image (1165).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1106).png" alt=""><figcaption></figcaption></figure>
 
-當參與成員達到簽名門限要求，發起人點擊「確定」。
+身份验证通过后，进入等待页面，需等待钱包其他成员加入，并且满足签名门限后，才能完成签名。
 
-<figure><img src="../../.gitbook/assets/image (1166).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1107).png" alt=""><figcaption></figcaption></figure>
 
-彈出礦工費彈窗，確認礦工費後，點擊「確定」。
+发起交易签名请求后，钱包的其他在线成员将会收到邀请通知，点击「多签邀请」。
 
-<figure><img src="../../.gitbook/assets/image (1167).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1108).png" alt=""><figcaption></figcaption></figure>
 
-進入交易簽名頁面，簽名成功後，系統自動將交易廣播上鏈，並提示操作成功。
+确认交易信息后，点击「加入」。
 
-<figure><img src="../../.gitbook/assets/image (1168).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1109).png" alt=""><figcaption></figcaption></figure>
 
-## **批量簽名**
+系统会要求进行身份验证，输入交易密码并点击「确定」。
 
-當待簽名交易較多時，可以使用批量簽名一次處理多筆交易，提高簽名效率。進入協作 > 待簽名，點擊右上角的「批處理」。
+<figure><img src="../../.gitbook/assets/image (1110).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1169).png" alt=""><figcaption></figcaption></figure>
+当参与成员达到签名门限要求，发起人点击「确定」。
 
-選擇要進行批量簽名的幣種，點擊「查看」。
+<figure><img src="../../.gitbook/assets/image (1111).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1170).png" alt=""><figcaption></figcaption></figure>
+弹出矿工费弹窗，确认矿工费后，点击「确定」。
 
-勾選需要處理的交易，選擇交易後，可以根據實際情況選擇：
+<figure><img src="../../.gitbook/assets/image (1112).png" alt=""><figcaption></figcaption></figure>
 
-**簽名**：確認授權該交易執行。\
-**駁回**：拒絕該交易，不再繼續簽名。
+进入交易签名页面，签名成功后，系统自动将交易广播上链，并提示操作成功。
 
-<figure><img src="../../.gitbook/assets/image (1171).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1113).png" alt=""><figcaption></figcaption></figure>
 
-點擊「簽名」後，系統顯示本次批量簽名包含的交易統計，點擊「確定」。
+#### Cregis手机端
 
-<figure><img src="../../.gitbook/assets/image (1172).png" alt=""><figcaption></figcaption></figure>
+您可以从首页待办页面或协作看到待签名的项目，点击后可看到该交易的详情，确认签名后需进行交易密码验证。
 
-點擊「確定」後，彈出礦工費彈窗，確認礦工費後，點擊「確定」。
+<div><figure><img src="../../.gitbook/assets/img_v3_0211n_4ce2c41f-024d-4e64-9dbb-8a8bf3b264hu.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/img_v3_0211n_90ac07a6-c4a4-46bb-a941-930313673dhu.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/img_v3_0211n_d7b2f54b-9488-471d-b4af-1620342fcahu.jpg" alt=""><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/image (1173).png" alt=""><figcaption></figcaption></figure>
+验证完成后会进入多签环节。**如果您是发起人**，可以在这里看到哪些成员已加入。\
+当加入的多签签名人数达到最低签名门槛时，签名发起人即可看到预估矿工费，并由发起人进行确认。
 
-系統會要求進行身份驗證，輸入交易密碼並點擊「確定」。
+<div><figure><img src="../../.gitbook/assets/img_v3_0211n_b3a53dac-2a6f-46fb-b2ec-2c441bdcfbhu.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/img_v3_0211n_0c4073c0-e479-4f2c-b7c1-770acf631ehu.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/img_v3_0211n_4b68bf29-772f-4575-96f8-6be4447fc0hu.jpg" alt=""><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/image (1174).png" alt=""><figcaption></figcaption></figure>
+## **批量签名**
 
-身份驗證通過後，系統執行批量簽名。
+当待签名交易较多时，可以使用批量签名一次处理多笔交易，提高签名效率。进入协作 > 待签名，点击右上角的「批处理」
 
-<figure><img src="../../.gitbook/assets/image (1175).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1114).png" alt=""><figcaption></figcaption></figure>
+
+选择要进行批量签名的币种，点击「查看」。
+
+<figure><img src="../../.gitbook/assets/image (1115).png" alt=""><figcaption></figcaption></figure>
+
+勾选需要处理的交易，选择交易后，可以根据实际情况选择：
+
+**签名**：确认授权该交易执行。\
+**驳回**：拒绝该交易，不再继续签名。
+
+<figure><img src="../../.gitbook/assets/image (1116).png" alt=""><figcaption></figcaption></figure>
+
+点击「签名」后，系统显示本次批量签名包含的交易统计，点击「确定」。
+
+<figure><img src="../../.gitbook/assets/image (1117).png" alt=""><figcaption></figcaption></figure>
+
+点击「确定」后，弹出矿工费弹窗，确认矿工费后，点击「确定」。
+
+<figure><img src="../../.gitbook/assets/image (1118).png" alt=""><figcaption></figcaption></figure>
+
+系统会要求进行身份验证，输入交易密码并点击「确定」。
+
+<figure><img src="../../.gitbook/assets/image (1119).png" alt=""><figcaption></figcaption></figure>
+
+身份验证通过后，系统执行批量签名。
+
+<figure><img src="../../.gitbook/assets/image (1121).png" alt=""><figcaption></figcaption></figure>
