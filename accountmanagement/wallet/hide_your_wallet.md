@@ -1,26 +1,25 @@
-# 隐藏钱包
+# 隱藏錢包
 
-## 隐藏钱包
+## **隱藏錢包**
 
-**Cregis 客户端**
+**Cregis PC客戶端**
 
-1. 您可以点击图标 <img src="../../.gitbook/assets/image (479).png" alt="" data-size="line"> 查看钱包管理界面。
+您可以點擊以下圖標查看錢包管理界面。
 
-<figure><img src="../../.gitbook/assets/image (886).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (53).png" alt=""><figcaption></figcaption></figure>
 
-2. 然后您可以在钱包管理中找到“隐藏钱包”选项。
+然後您可以在錢包管理中找到“隱藏錢包”選項。
 
-<figure><img src="../../.gitbook/assets/image (890).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (54).png" alt=""><figcaption></figcaption></figure>
 
-**Cregis 手机端**
+**Cregis手機端**
 
-<figure><img src="../../.gitbook/assets/image (740).png" alt=""><figcaption></figcaption></figure>
+您可以按以下流程找到隱藏錢包的入口
 
-## 显示已隐藏的钱包
+<figure><img src="../../.gitbook/assets/image (252).png" alt=""><figcaption></figcaption></figure>
 
-目前显示钱包只能在PC客户端处理，您可右键点“钱包”区域，即可看到显示隐藏钱包的选项。
+## **顯示已隱藏的錢包**
 
-<figure><img src="../../.gitbook/assets/image (891).png" alt=""><figcaption></figcaption></figure>
+目前只有PC版可以顯示已隱藏的錢包，您需右鍵點擊“錢包”下的空白區域，即可看到顯示隱藏錢包的選項。
 
-
-
+<figure><img src="../../.gitbook/assets/image (432).png" alt=""><figcaption></figcaption></figure>
