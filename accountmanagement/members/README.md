@@ -1,19 +1,19 @@
-# 成员
+# 成員
 
-## 新增成员
+## **新增成員**
 
-您可以通过输入成员的邮箱来添加成员。邀请成员后，受邀成员的状态将变为“待处理”。受邀成员将收到一封电子邮件或消息通知，提示他们注册或登录Cregis客户端以加入团队。
+您可以通過輸入成員的郵箱來添加成員。邀請成員後，受邀成員的狀態將變為“待處理”。受邀成員將收到一封電子郵件或消息通知，提示他們註冊或登錄Cregis客戶端以加入團隊。
 
-<figure><img src="../../.gitbook/assets/image (850).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption></figcaption></figure>
 
-点击“确认”后，您需要完成Google及团队创建人电邮验证。完成后将弹出成功提示。
+點擊“確認”後，您可能需要完成Google驗證。完成後將彈出成功提示。
 
+## **刪除成員**
 
+您可以通過團隊成員旁邊的圖標刪除該成員。
 
-## 删除成员
+<figure><img src="../../.gitbook/assets/image (506).png" alt=""><figcaption></figcaption></figure>
 
-您可以通过团队成员旁边的图标<img src="../../.gitbook/assets/image (227).png" alt="" data-size="line">删除该成员。
+確認刪除成員後，您需要完成Google驗證。
 
-<figure><img src="../../.gitbook/assets/image (851).png" alt=""><figcaption></figcaption></figure>
-
-确认删除成员后，您需要完成Google验证。
+<figure><img src="../../.gitbook/assets/image (507).png" alt=""><figcaption></figcaption></figure>

@@ -10,11 +10,11 @@
 
 * 目前自動化功能只開放於月費用戶，並需<mark style="color:green;">**每月額外支付 USD $500**</mark>才可以使用此功能。如需開通可到以下帳戶介面，點擊「開通」。
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
 * 點擊後會有視窗彈出，用戶可以選擇所需的月份並按提交。
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 * 提交訂單後可以立即支付，支付成功後便可開通。
 
