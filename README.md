@@ -1,20 +1,19 @@
-# Product Overview
+# 產品概覽
 
-At Cregis, we are dedicated to providing innovative financial tools that enable seamless and secure management of digital assets for businesses. Our suite of products empowers enterprises to manage, transact, and leverage cryptocurrencies with ease. Whether your business is looking to integrate cryptocurrency solutions or enhance existing financial operations, Cregis equips you with state-of-the-art technologies designed to optimize efficiency and security. From self-custody wallets to payment engines and financial services, Cregis is here to support your business in navigating the evolving digital economy with confidence.
+在Cregis，我們致力於提供創新的金融工具，幫助用戶輕鬆且安全地管理數字資產。我們的產品套件為個人和企業提供強大的功能，讓他們能夠輕鬆地管理、交易和運用加密貨幣。無論您是希望完全掌控資產的個人，還是尋求整合加密貨幣解決方案的企業，Cregis都能通過最先進的技術助您提升財務運營效能。從自我託管錢包到支付引擎及金融服務，Cregis將幫助您自信且高效地應對不斷發展的數字經濟。
 
-## Self-Custody MPC Wallet
+## **自託管MPC錢包**
 
-Cregis MPC Wallet is a crypto asset management tool designed for users to have full control over their digital assets. Unlike custodial wallets, the private keys for self-custody wallets are held by the users themselves, ensuring that Cregis has no access to their private keys or funds, thus maximizing security and privacy. The wallet supports multiple cryptocurrencies and blockchain networks, along with robust security features.
+Cregis MPC錢包是一款加密資產管理工具，旨在讓用戶完全掌控他們的數字資產。與託管型錢包不同，自託管錢包的私鑰由用戶自己掌握，Cregis無法訪問用戶的私鑰或資金，從而最大限度地保障安全性和隱私。此錢包支持多種加密貨幣和區塊鏈網絡，並具備強大的安全功能。
 
-## Wallet as a Service
+## **錢包即服務 (WaaS)**
 
-Cregis offers a standardized wallet API that allows businesses to create wallet addresses and conduct cryptocurrency transactions without the need to develop or maintain the underlying wallet technology. These addresses are fully owned by the business and can be easily consolidated. By leveraging Cregis’s wallet API, businesses can focus more on designing user flows and interfaces while enhancing brand marketing efforts, ultimately creating greater value for their products.
+Cregis提供標準化的錢包API，讓企業可以創建錢包地址並進行加密貨幣交易，而無需自行開發或維護底層錢包技術。這些地址完全由企業擁有，且可以輕鬆合併管理。通過使用Cregis的錢包API，企業可以更專注於設計用戶流程和界面，並提升品牌行銷，最終為產品創造更大價值。
 
-## Cregis Payment Engine
+## **支付引擎 (**&#x50;ayment Engin&#x65;**)**
 
-Cregis is committed to addressing the various challenges of traditional acquiring for merchants, offering a range of crypto acquiring tools including checkout pages, QR codes, POS machines, and invoices to help merchants break free from the constraints of traditional banks. Cregis supports multiple blockchain networks and fiat currencies, providing real-time settlement with T+0 processing, significantly enhancing capital efficiency while reducing cross-border settlement costs.
+Cregis致力於解決傳統收單支付的種種挑戰，為商家提供一系列加密收單工具，包括結賬頁面、二維碼、POS機和發票，幫助商家擺脫傳統銀行的限制。Cregis支持多個區塊鏈網絡和法幣，並提供T+0處理的即時結算，大幅提高資金效率並降低跨境結算成本。
 
-## Marketplace
+## 應用市場 **(Marketplace)**
 
-Cregis App Marketplace features third-party services actively integrated by Cregis, providing users with more diverse Web3 applications and services while building a more complete and interconnected Web3 ecosystem. The marketplace offers exchange services and a compliant, convenient fiat off-ramp, allowing users to exchange crypto assets directly within the platform and convert assets into fiat for withdrawal to bank accounts, seamlessly connecting Crypto with traditional finance. We continue to introduce high-quality applications across DeFi, NFT, wallet management, payments, and other domains, creating a comprehensive and easy-to-use Web3 gateway for users—no need to switch between multiple platforms to enjoy a complete Web3 service experience.
-
+Cregis 應用市場由 Cregis 主動接入第三方服務，為用戶提供更多元化的 Web3 應用與服務，構建更完整、更互通的 Web3 生態系統。應用市場提供兌換服務與合規便捷的法幣出金通道，讓用戶可在平台內直接進行加密資產兌換，並將資產轉換為法幣提取至銀行帳戶，無縫連接 Crypto 與傳統金融。我們持續引入涵蓋 DeFi、NFT、錢包管理、支付等領域的優質應用，為用戶打造功能全面、操作便捷的 Web3 入口，無需切換多個平台，即可享受完整的 Web3 服務體驗。
