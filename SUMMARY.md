@@ -86,8 +86,9 @@
 * [修改支付引擎配置](deveoper-and-payment-engine/xiu-gai-zhi-fu-yin-qing-pei-zhi.md)
 * [查詢訂單相關記錄](deveoper-and-payment-engine/records.md)
 * [支付鏈結（收銀台）](deveoper-and-payment-engine/checkout_page.md)
+* [(old) WordPress+WooCommerce 插件](deveoper-and-payment-engine/old-wordpress+woocommerce-cha-jian.md)
+* [(old1) WordPress+WooCommerce 插件](deveoper-and-payment-engine/old1-wordpress+woocommerce-cha-jian.md)
 * [WordPress+WooCommerce 插件](deveoper-and-payment-engine/wordpress+woocommerce-cha-jian.md)
-* [WordPress+WooCommerce 插件](deveoper-and-payment-engine/wordpress+woocommerce-cha-jian-1.md)
 
 ## 6. 團隊API
 
