@@ -1,5 +1,5 @@
-# 為什麼我的錢包數據無法載入？
+# 为什么我的钱包数据无法载入？
 
-這種情況一般是由網絡問題引致，您可以首先檢查您的網路是否正常，如果有開啟VPN的話請您關掉重試，同時您亦可以於Cregis內切換MPC網絡，操作步驟可參考以下圖示：
+这种情况一般是由网络问题引起的，您可以首先检查您的网络是否正常。如果启用了 VPN，请关闭后重试。同时，您也可以在 Cregis 内切换 MPC 网络，可参考以下路径进入页面。
 
-<figure><img src="../../../.gitbook/assets/image (1241).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1179).png" alt=""><figcaption></figcaption></figure>
