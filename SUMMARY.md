@@ -87,6 +87,7 @@
 * [查詢訂單相關記錄](deveoper-and-payment-engine/records.md)
 * [支付鏈結（收銀台）](deveoper-and-payment-engine/checkout_page.md)
 * [WordPress+WooCommerce 插件](deveoper-and-payment-engine/wordpress+woocommerce-cha-jian.md)
+* [WordPress+WooCommerce 插件](deveoper-and-payment-engine/wordpress+woocommerce-cha-jian-1.md)
 
 ## 6. 團隊API
 
