@@ -88,7 +88,7 @@
 * [支付鏈結（收銀台）](deveoper-and-payment-engine/checkout_page.md)
 * [(old) WordPress+WooCommerce 插件](deveoper-and-payment-engine/old-wordpress+woocommerce-cha-jian.md)
 * [(old1) WordPress+WooCommerce 插件](deveoper-and-payment-engine/old1-wordpress+woocommerce-cha-jian.md)
-* [WordPress+WooCommerce 插件](deveoper-and-payment-engine/wordpress+woocommerce-cha-jian.md)
+* [WordPress+WooCommerce 插件](deveoper-and-payment-engine/wordpress-woocommerce-cha-jian.md)
 
 ## 6. 團隊API
 
