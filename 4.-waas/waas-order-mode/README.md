@@ -67,7 +67,8 @@ description: >-
 
     When the first payment is less than the order amount, the order does not fail immediately. Instead, it enters an additional payment process and trigger additional\_payment\_required callback, allowing the payer to complete the remaining balance. This additional payment process is triggered only when all of the following conditions are met.<br>
 
-    * The actual amount received is less than the order amount minus the underpayment tolerance (default is 0).<br>
+    * Underpayment tolerance is enabled (not null) and is set via a tolerance amount.<br>
+    * The actual amount received is less than the order amount minus the underpayment tolerance.<br>
     * The first payment for the order.
 
 
@@ -91,15 +92,17 @@ description: >-
 
 
 
-    * The actual amount paid is greater than the order amount plus the overpayment tolerance (default is 0).<br>
+    * Overpayment tolerance is enabled (not null) and is set via a tolerance amount.<br>
+    * The actual amount paid is greater than the order amount plus the overpayment tolerance.<br>
 
     b. Full Refund<br>
 
     When invalid payment(s) are received, a full refund will be triggered. In this situation, both a refund callback and an order callback (cancelled) will be triggered simultaneously, so the original order flow is automatically cancelled. The full refund will be triggered under one of the following conditions:<br>
 
-    * The actual amount paid is less than the order amount minus the underpayment tolerance (default is 0), and the payment currency is a non-stablecoin.<br>
+    * Underpayment tolerance is enabled (not null) and is set via a tolerance amount.<br>
+    * The actual amount paid is less than the order amount minus the underpayment tolerance, and the payment currency is a non-stablecoin.<br>
     * The additional payment was not completed within the 7-day time limit.<br>
-    * After the second payment in the additional payment, the actual amount paid is still less than the order amount minus the underpayment tolerance (default is 0).
+    * After the second payment in the additional payment, the actual amount paid is still less than the order amount minus the underpayment tolerance.
 
     \
     Both refunds can be completed by one of the below methods:<br>
